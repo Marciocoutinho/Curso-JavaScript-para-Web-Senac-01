@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerenciador de Tarefas</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Tela de Login -->
+    <div id="tela-login" class="tela-login">
+      <div class="login-container">
+        <h1>Gerenciador de Tarefas</h1>
+        <form id="form-login" aria-label="Formulário de login">
+          <div class="form-group">
+            <label for="usuario">Usuário:</label>
+            <input
+              type="text"
+              id="usuario"
+              placeholder="Digite seu usuário"
+              aria-label="Campo de usuário"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="senha">Senha:</label>
+            <input
+              type="password"
+              id="senha"
+              placeholder="Digite sua senha"
+              aria-label="Campo de senha"
+              required
+            />
+          </div>
+
+          <p id="erro-login" class="erro-login"></p>
+
+          <button type="submit" class="btn-login">Entrar</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Aplicação Principal -->
+    <div id="app" class="app" style="display: none">
+      <header class="app-header">
+        <h1>Gerenciador de Tarefas</h1>
+      </header>
+
+      <main class="app-content">
+        <form id="form-tarefa" aria-label="Adicionar nova tarefa">
+          <input
+            type="text"
+            id="input-tarefa"
+            placeholder="Digite uma nova tarefa"
+            aria-label="Descrição da tarefa"
+          />
+          <button type="submit">Adicionar</button>
+        </form>
+
+        <!-- Mensagens de erro ou sucesso -->
+        <p id="mensagem" role="status" aria-live="polite"></p>
+
+        <!-- Lista de tarefas -->
+        <ul id="lista-tarefas" aria-label="Lista de tarefas"></ul>
+
+        <!-- Dica externa -->
+        <p id="dica"></p>
+
+        <!-- Botão de Logout -->
+        <div class="logout-container">
+          <button id="btn-logout" class="btn-logout" type="button">Sair</button>
+        </div>
+      </main>
+    </div>
+
+    <!-- JavaScript -->
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerenciador de Tarefas</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <header class="app-header">
+      <h1>Gerenciador de Tarefas</h1>
+    </header>
+
+    <main class="app-content">
+
+      <form id="form-tarefa" aria-label="Adicionar nova tarefa">
+        <input
+          type="text"
+          id="input-tarefa"
+          placeholder="Digite uma nova tarefa"
+          aria-label="Descrição da tarefa"
+        />
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <!-- Mensagens de erro ou sucesso -->
+      <p id="mensagem" role="status" aria-live="polite"></p>
+
+      <!-- Lista de tarefas -->
+      <ul id="lista-tarefas" aria-label="Lista de tarefas"></ul>
+
+      <!-- Dica externa -->
+      <p id="dica"></p>
+
+    </main>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

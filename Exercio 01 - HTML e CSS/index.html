@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curso HTML5 - Página Institucional</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Curso HTML5</h1>
+      <p>
+        Aprenda a estruturar páginas web com semântica, acessibilidade e boas
+        práticas.
+      </p>
+
+      <nav aria-label="Navegação principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#grade">Grade</a></li>
+          <li><a href="#matricula">Matrícula</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="sobre">
+        <h2>Sobre o curso</h2>
+        <p>
+          Este curso apresenta os fundamentos do HTML5 e como organizar conteúdo
+          corretamete.
+        </p>
+        <img
+          src="https://al.senac.br/common/img/global/custom/logo.svg"
+          alt="Logo do Senac AL e Fecomercio"
+        />
+      </section>
+
+      <section id="grade">
+        <h2>Grade do curso</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Módulo</th>
+              <th scope="col">Carga horária</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Estrutura do documento</td>
+              <td>4h</td>
+              <td>Ativo</td>
+            </tr>
+            <tr>
+              <td>Listas, links e imagens</td>
+              <td>4h</td>
+              <td>Ativo</td>
+            </tr>
+            <tr>
+              <td>Formulários e tabelas</td>
+              <td>6h</td>
+              <td>Ativo</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="matricula">
+        <h2>Matrícula</h2>
+        <form action="#" method="post">
+          <p>
+            <label for="nome">Nome:</label><br />
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Digite seu nome"
+              required
+            />
+          </p>
+          <p>
+            <label for="email">E-mail:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Digite seu email"
+              required
+            />
+          </p>
+          <p>
+            <label for="turno">Turno:</label><br />
+            <select name="turno" id="turno" required>
+              <option value="manha">Manhã</option>
+              <option value="tarde">Tarde</option>
+              <option value="noite">Noite</option>
+            </select>
+          </p>
+          <p>Modalidade:</p>
+          <p>
+            <input
+              type="radio"
+              id="presencial"
+              name="modalidade"
+              value="presencial"
+              required
+            />
+            <label for="presencial">Presencial</label><br />
+            <input type="radio" id="ead" name="modalidade" value="ead" />
+            <label for="ead">EAD</label>
+          </p>
+          <p>
+            <input type="checkbox" id="termos" name="termos" required />
+            <label for="termos">Li e aceito os termos</label>
+          </p>
+          <p>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 - Curso HTML5</p>
+    </footer>
+  </body>
+</html>
